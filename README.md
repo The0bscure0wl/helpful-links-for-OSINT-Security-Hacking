@@ -71,7 +71,7 @@ Informatives YT Video von Netzwerk Recherche dazu: (https://www.youtube.com/watc
 - [Name Checkr](http://www.namecheckr.com)
 - [Verfügbaren Benutzernamen finden](https://namecheckup.com) 
 - [NameKetchup](https://nameketchup.com) 
-- [User Search](http://www.usersearch.org)
+- [UserSearch](https://usersearch.com/) - Recherche nach Benutzernamen, E-Mail-Adressen und Telefonnummern mit integrierten Premium-OSINT-Daten. Einige Benutzernamensuchen sind ohne Konto möglich; der volle Zugriff erfordert ein Konto, Premium-Daten sind kostenpflichtig.
 - [WhatsMyName](https://whatsmyname.app/)
 - [User Searcher](https://www.user-searcher.com)
 
